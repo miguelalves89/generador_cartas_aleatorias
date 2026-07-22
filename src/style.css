@@ -1,5 +1,21 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
-
+html,
 body{
+    min-height:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #35654d
+}
+
+
+.card{
+    width: 250px;
+    height: 350px;
     background: white;
+   display:flex;
+   flex-direction: column;
+   border: 1px solid black;
+   border-radius: 10px;
+   box-shadow: 0 15px 25px rgba(0,0,0,.3);
 }
