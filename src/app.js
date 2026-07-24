@@ -2,9 +2,6 @@ import "bootstrap";
 import "./style.css";
 
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
-
 window.onload = function() {
   //write your code here
   const palos = ["♦", "♥", "♠", "♣"];
@@ -14,11 +11,16 @@ window.onload = function() {
   let valor = Math.floor(Math.random() * valores.length)
    let valortOP = document.querySelector(".top")
    valortOP.innerHTML = palos[palo]
-   valorBotton = document.querySelector(".botton")
-   valorBotton.innerHTML = palos[palo]
+   let valorBottom = document.querySelector(".bottom")
+   valorBottom.innerHTML = palos[palo]
+   let valorMedium = document.querySelector(".medium")
+   valorMedium.innerHTML = valores[valor]
 
    if(palos[palo] == "♦" || palos[palo] == "♥"){
-     palos[palo].style.color = "red"
+    console.log("entro al if")
+     valortOP.style.color = "red"
+     valorBottom.style.color = "red"
+     valorMedium.style.color = "red"
    }
   
 };
